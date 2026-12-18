@@ -111,7 +111,7 @@
 | :--- | :--- | :--- |
 | [**Mova-AI**](https://github.com/Jensen-Yang-CN/Mova-AI) 🏆 | `Kotlin` `Compose` `FastAPI` `Qwen3-0.6B` `LoRA` | **第八届全球校园 AI 算法精英大赛全国三等奖** · 双教师标注 + MinHash 去重（14.7%）+ 子模覆盖（+18.4%）构造 5500/500 数据集；LoRA 微调后 JSON 合法率 `86.8% → 100%`（scene `99.6%` / intent `97.0%` / 槽位 F1 `96.3%`）；`Q4_K_M` 量化至 **397MB** 跑通 JNI 端侧真机推理 |
 | [**ClothingInspection**](https://github.com/Jensen-Yang-CN/ClothingInspection) / [**Paper**](https://github.com/Jensen-Yang-CN/Paper) 🏆 | `YOLOv11` `Qwen3.6` `Neo4j` `Vue3` `FastAPI` | **第十六届全国大学生电子商务“三创赛”省二等奖** · C-Guard 数智鉴衣官：YOLOv11 微痕检测（`81.3ms`, mAP50 `86.5%`）+ Neo4j 五维动态信用图谱 + 通义万象 2.5 Turbo 与 SHA-256 防伪母版 + 双知识库防幻觉 RAG（服务 `1207` 次对话，平均调度 `4.4` 工具） |
-| [**Waterway-Bureau**](https://github.com/Jensen-Yang-CN/Waterway-Bureau) | `PyTorch` `YOLO` `AutoResearch` `LLM` | 水工结构四类病害检测与单卡 LLM 自治调参框架（113 轮实验双门控防注水，代码/数据集/权重/实验日志全开源复现） |
+| [**Waterway-Bureau**](https://github.com/Jensen-Yang-CN/Waterway-Bureau) | `PyTorch` `YOLO` `AutoResearch` `LLM` | 水工结构四类病害检测与单卡 LLM 自治调参框架（113 轮实验双门控防注水；纯代码开源，数据集与权重已脱敏移除） |
 | [**Siglip**](https://github.com/Jensen-Yang-CN/Siglip) | `CLIP` `SigLIP` `Transformers` `vLLM` | YOLO 找框 → SigLIP 逐框判类，含零样本 / 提示词 / 裁剪 / 整图 / 混合全对比评测与微调管线 |
 | [**IndexTTS_2.5**](https://github.com/Jensen-Yang-CN/IndexTTS_2.5) | `FastAPI` `PyTorch BF16` `B200` `Docker` | 零样本语音克隆可部署服务与 B200 实测调优（CFM 步数 `25→10`，RTF `0.42`） |
 | [**Project_2-3**](https://github.com/Jensen-Yang-CN/Project_2-3) | `C++` `Qt` `PCL` `Eigen` `OpenCV` | 无人船多传感器感知与 SLAM 系统（PCAP 回放、雷达点云可视化、泊位检测、ENU 建图与 UDP `0xFB/0xFC` 实时投递） |
