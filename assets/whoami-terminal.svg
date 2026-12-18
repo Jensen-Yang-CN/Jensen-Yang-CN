@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 265" width="100%" height="100%">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0A0E17"/>
+    </linearGradient>
+    <linearGradient id="termHead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "PingFang SC", "Microsoft YaHei", monospace; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor { animation: blink 1s step-end infinite; }
+  </style>
+
+  <!-- Window Frame -->
+  <rect x="2" y="2" width="1196" height="261" rx="14" fill="url(#termBg)" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <path d="M 2 16 Q 2 2 16 2 L 1184 2 Q 1198 2 1198 16 L 1198 38 L 2 38 Z" fill="url(#termHead)"/>
+  <line x1="2" y1="38" x2="1198" y2="38" stroke="#30363D" stroke-width="1"/>
+  <circle cx="24" cy="20" r="6" fill="#FF5F56"/>
+  <circle cx="44" cy="20" r="6" fill="#FFBD2E"/>
+  <circle cx="64" cy="20" r="6" fill="#27C93F"/>
+  <text x="600" y="24" text-anchor="middle" class="mono" font-size="12.5" fill="#8B949E">
+    jensen@pku-wiai: ~/profile — zsh
+  </text>
+
+  <!-- Terminal Body -->
+  <g class="mono" font-size="14">
+    <!-- Command -->
+    <text x="26" y="68" fill="#10B981">➜</text>
+    <text x="46" y="68" fill="#38BDF8">~/profile</text>
+    <text x="134" y="68" fill="#E2E8F0">cat jensen.yaml</text>
+
+    <!-- YAML Lines -->
+    <text x="26" y="98" fill="#7DD3FC">identity:</text>
+    <text x="140" y="98" fill="#FDE68A">"杨骏杰 (Jensen Yang) · Software Eng (B.S.) → CS Applied Tech (M.S. @ WIT)"</text>
+
+    <text x="26" y="124" fill="#7DD3FC">standing:</text>
+    <text x="140" y="124" fill="#A7F3D0">"学硕综测排名 #1 · 一等学业奖学金 · 学位课均分 91.1/100 (算法 97 / 图像 94)"</text>
+
+    <text x="26" y="150" fill="#7DD3FC">intern:</text>
+    <text x="140" y="150" fill="#F9A8D4">"北京大学武汉人工智能研究院 (PKU-WIAI) · 算法实习生 (2026.08 - Present)"</text>
+
+    <text x="26" y="176" fill="#7DD3FC">stack:</text>
+    <text x="140" y="176" fill="#CBD5E1">["LLM AutoResearch", "YOLO / SigLIP", "Dify + vLLM + RAG", "Qwen3-LoRA Edge", "IndexTTS-B200", "C++ SLAM"]</text>
+
+    <text x="26" y="202" fill="#7DD3FC">awards:</text>
+    <text x="140" y="202" fill="#C4B5FD">"3× 国家级三等奖 (全球校园AI算法精英大赛 / 团队天梯赛 / 数媒竞赛) · 3× 省级奖项 · 校一等奖"</text>
+
+    <!-- Bottom Prompt -->
+    <text x="26" y="236" fill="#10B981">➜</text>
+    <text x="46" y="236" fill="#38BDF8">~/profile</text>
+    <text x="134" y="236" fill="#94A3B8">echo "Ready to build next-gen AI systems."</text>
+    <rect x="488" y="223" width="9" height="17" rx="1.5" fill="#38BDF8" class="cursor"/>
+  </g>
+</svg>
