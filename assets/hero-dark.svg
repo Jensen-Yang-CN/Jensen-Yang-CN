@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" fill="none" role="img" aria-label="Jensen Yang - LLM Systems and Full-Stack AI Engineer">
+  <defs>
+    <pattern id="dotGridDark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#30363D" fill-opacity="0.8" />
+    </pattern>
+    <linearGradient id="bgFadeDark" x1="0" y1="0" x2="960" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#11161D" />
+    </linearGradient>
+    <linearGradient id="dotMaskGradDark" x1="480" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1" />
+    </linearGradient>
+    <mask id="dotMaskDark">
+      <rect x="480" y="0" width="480" height="236" fill="url(#dotMaskGradDark)" />
+    </mask>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    </style>
+  </defs>
+
+  <!-- Card Canvas -->
+  <rect x="0.5" y="0.5" width="959" height="235" rx="12" fill="url(#bgFadeDark)" stroke="#30363D" />
+  <rect x="480" y="1" width="479" height="234" rx="12" fill="url(#dotGridDark)" mask="url(#dotMaskDark)" />
+
+  <!-- Subtle Left Architectural Accent Rule -->
+  <rect x="0" y="34" width="3" height="168" rx="1.5" fill="#58A6FF" opacity="0.9" />
+
+  <!-- Left Column: Editorial Identity -->
+  <g transform="translate(42, 0)">
+    <!-- Eyebrow -->
+    <circle cx="4" cy="43" r="3.5" fill="#58A6FF" />
+    <text x="15" y="47" class="mono" font-size="11" font-weight="500" letter-spacing="0.06em" fill="#8B949E">PKU-WIAI INTERN  &#183;  WUHAN, CHINA</text>
+
+    <!-- Name -->
+    <text x="0" y="102" class="sans" font-size="40" font-weight="700" letter-spacing="-0.03em" fill="#F0F6FC">Jensen Yang<tspan dx="14" font-size="19" font-weight="400" letter-spacing="0" fill="#8B949E">&#26472;&#39567;&#26480;</tspan></text>
+
+    <!-- Role -->
+    <text x="0" y="136" class="sans" font-size="16.5" font-weight="600" letter-spacing="-0.01em" fill="#E6EDF3">LLM Systems &amp; Full-Stack AI Engineer</text>
+
+    <!-- Crisp Positioning Line -->
+    <text x="0" y="162" class="sans" font-size="13" fill="#8B949E">Production agent workflows, LoRA edge models, multimodal CV &amp; reliable serving.</text>
+
+    <!-- Quiet Metadata Bar -->
+    <line x1="0" y1="184" x2="512" y2="184" stroke="#21262D" stroke-width="1" />
+    <text x="0" y="205" class="mono" font-size="11" fill="#8B949E">WIT M.S. Rank #1 (91.1)  &#183;  3&#215; National Awards  &#183;  Python / C++ / Kotlin / Vue</text>
+  </g>
+
+  <!-- Right Column: Minimalist System Focus Schematic -->
+  <g transform="translate(596, 30)">
+    <rect x="0" y="0" width="324" height="176" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+
+    <!-- Header bar -->
+    <text x="16" y="24" class="mono" font-size="10" font-weight="600" letter-spacing="0.08em" fill="#8B949E">CORE ARCHITECTURE</text>
+    <text x="308" y="24" text-anchor="end" class="mono" font-size="10" fill="#58A6FF">4 PILLARS</text>
+    <line x1="0" y1="36" x2="324" y2="36" stroke="#21262D" stroke-width="1" />
+
+    <!-- Hairline Connectors -->
+    <line x1="152" y1="74" x2="172" y2="74" stroke="#30363D" stroke-width="1" />
+    <line x1="84" y1="100" x2="84" y2="112" stroke="#30363D" stroke-width="1" />
+    <line x1="240" y1="100" x2="240" y2="112" stroke="#30363D" stroke-width="1" />
+    <line x1="152" y1="138" x2="172" y2="138" stroke="#30363D" stroke-width="1" />
+    <circle cx="162" cy="74" r="2.2" fill="#58A6FF" />
+    <circle cx="162" cy="138" r="2.2" fill="#484F58" />
+
+    <!-- Node 01 -->
+    <g transform="translate(16, 48)">
+      <rect x="0" y="0" width="136" height="52" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="12" y="20" class="mono" font-size="9.5" font-weight="600" fill="#58A6FF">01</text>
+      <text x="30" y="20" class="sans" font-size="11.5" font-weight="600" fill="#F0F6FC">LLM Workflows</text>
+      <text x="12" y="39" class="mono" font-size="10" fill="#8B949E">Dify &#183; vLLM &#183; RAG</text>
+    </g>
+
+    <!-- Node 02 -->
+    <g transform="translate(172, 48)">
+      <rect x="0" y="0" width="136" height="52" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="12" y="20" class="mono" font-size="9.5" font-weight="600" fill="#58A6FF">02</text>
+      <text x="30" y="20" class="sans" font-size="11.5" font-weight="600" fill="#F0F6FC">Post-Training</text>
+      <text x="12" y="39" class="mono" font-size="10" fill="#8B949E">LoRA &#183; Q4_K_M &#183; JNI</text>
+    </g>
+
+    <!-- Node 03 -->
+    <g transform="translate(16, 112)">
+      <rect x="0" y="0" width="136" height="52" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="12" y="20" class="mono" font-size="9.5" font-weight="600" fill="#58A6FF">03</text>
+      <text x="30" y="20" class="sans" font-size="11.5" font-weight="600" fill="#F0F6FC">Multimodal AI</text>
+      <text x="12" y="39" class="mono" font-size="10" fill="#8B949E">YOLO &#183; SigLIP &#183; TTS</text>
+    </g>
+
+    <!-- Node 04 -->
+    <g transform="translate(172, 112)">
+      <rect x="0" y="0" width="136" height="52" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <text x="12" y="20" class="mono" font-size="9.5" font-weight="600" fill="#58A6FF">04</text>
+      <text x="30" y="20" class="sans" font-size="11.5" font-weight="600" fill="#F0F6FC">Engineering</text>
+      <text x="12" y="39" class="mono" font-size="10" fill="#8B949E">FastAPI &#183; C++ &#183; Vue</text>
+    </g>
+  </g>
+</svg>
