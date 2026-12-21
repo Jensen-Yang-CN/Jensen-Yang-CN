@@ -85,40 +85,13 @@
 
 ---
 
-### 🔧 其他竞赛、工程与全栈项目
-
-| 项目 | 技术栈 | 简介 |
-| :--- | :--- | :--- |
-| 🛡️ [**ClothingInspection**](https://github.com/Jensen-Yang-CN/ClothingInspection) & [**Paper**](https://github.com/Jensen-Yang-CN/Paper) <sub>🥈 省二</sub> | `Qwen3.6` `YOLOv11` `Neo4j` `FastAPI` `Vue 3` | C-Guard 服装电商多模态风控：Function Calling 多工具编排（1,207 次对话、均调 4.4 工具）、YOLOv11（`81.3ms` / mAP50 `86.5%`）、Neo4j 动态信用图谱与原文引用 RAG |
-| 🗺️ [**PipePulse-GIS**](https://github.com/Jensen-Yang-CN/PipePulse-GIS) <sub>🥇 国三</sub> | `Vue 3` `Cesium` `Spring Boot` `Netty` | **脉安云图**：尾矿输送管道渗漏在线监测与三维 GIS 运维系统（已脱敏，受理发明专利 1 项），支持 WebSocket 实时告警与 Modbus 模拟联调 |
-| 🚢 [**Project_2-3**](https://github.com/Jensen-Yang-CN/Project_2-3) | `C++` `Qt` `PCL` `Eigen` `OpenCV` | 无人船多传感器感知与 DLO SLAM 系统：PCAP 回放、泊位检测、ENU 建图与 UDP `0xFB/0xFC` 实时投递 |
-| 📚 [**RAG**](https://github.com/Jensen-Yang-CN/RAG) | `Python` `BM25` `BGE` `RRF` | 中文法律知识库（55,348 条法条 / 309 测试题），基于 `Milvus Lite` 实现混合检索统一评测 |
-| 💬 [**yunliuAgent**](https://github.com/Jensen-Yang-CN/yunliuAgent) | `Python` `Vue` `YOLO` `VLM` | 将传统视频检测升级为对话式 AI 智能体，支持在线/离线双模降级与思维链可视化 |
-
-<details>
-<summary>📦 更多项目与实验（4 个仓库）</summary>
-
-<br />
-
-- 📈 [**Vital_Traffic_Flow_in_Optics_Valley**](https://github.com/Jensen-Yang-CN/Vital_Traffic_Flow_in_Optics_Valley) (`Python` / `T-GCN`) — 武汉光谷核心区路网微循环韧性评估与级联失效推演（统计建模校赛一等奖）。
-- 🏥 [**DRG-DIP**](https://github.com/Jensen-Yang-CN/DRG-DIP) (`Python` / `JavaScript`) — 全国版 CHS-DIP 3.0 与 CHS-DRG 3.0 单病例规则分组与判断路径演示。
-- 🏗️ [**OnlyThis**](https://github.com/Jensen-Yang-CN/OnlyThis) (`Vue` / `Node.js` / `MySQL` / `DeepSeek`) — 智能建造工程 AI 微信小程序（施工日志安全审核 + 在线题库）。
-- 🌾 [**AI_Help_Farmers**](https://github.com/Jensen-Yang-CN/AI_Help_Farmers) (`uni-app` / `Express` / `MySQL`) — 青禾共耕助农小程序（AI 果蔬识别 + 问答 + 产地直供）。
-
-</details>
-
----
-
 ### 🎓 教育背景与荣誉奖项
 
 - 📘 **武汉工程大学** · 计算机应用技术（硕士） &nbsp;`2025.09 – 2028.06`  
   一等学业奖学金（**学硕综测第 1**） · 2025 届优秀研究生 · 学位课均分 **`91.1 / 100`**（算法分析与设计 `97` · 图像分析与识别 `94` · 软件工程方法学 `93` · 计算机视觉 `90` · 人工智能新技术应用 `89`）
 - 💻 **武汉工程大学** · 软件工程（学士） &nbsp;`2021.09 – 2025.06`
 
-<details>
-<summary>🏆 查看竞赛、专利与荣誉明细</summary>
-
-<br />
+#### 🏆 竞赛、专利与荣誉明细
 
 - 🥇 **国家级总决赛三等奖 × 2**
   - 第八届全球校园人工智能算法精英大赛（AI+软件创新）· **全国总决赛三等奖**（单人，`2026.12`，省赛二等奖晋级）
@@ -133,8 +106,6 @@
   - 2025 年全国大学生统计科学与算法编程挑战赛（研究生组算法赛道）· **优秀奖**（`2025.10`）
   - 全国大学生统计建模大赛（2026）· **校赛一等奖**（负责人，《数治光谷》，`2026.05`）
   - 发明专利受理 **1 项**（矿浆输送管道法兰盘渗漏检测方法及系统，`2026.05`）
-
-</details>
 
 ---
 
