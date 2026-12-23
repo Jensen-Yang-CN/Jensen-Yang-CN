@@ -77,7 +77,7 @@
 
 ### 🏢 实习经历 · 北京大学武汉人工智能研究院
 
-> **算法实习生** &nbsp;·&nbsp; `2026.08 – 至今` &nbsp;·&nbsp; 武汉
+> **算法开发工程师** &nbsp;·&nbsp; `2026.08 – 至今` &nbsp;·&nbsp; 武汉
 
 - 🎙️ **`IndexTTS-2.5` 推理服务化与 GPU 性能调优（NVIDIA B200）**
   - **应用侧**：基于 `FastAPI / Pydantic` 适配 **8 个**语音合成、流式输出与音色管理 REST 接口；引入 `asyncio.BoundedSemaphore`（默认并发 4）与 HTTP `429` 限流，完成 `Dockerfile` / `docker-compose` / `k8s-deployment.yaml`（权重运行时挂载）容器化配置与 `uv + cu128` 依赖排障。
