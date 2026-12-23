@@ -1,13 +1,13 @@
 <!-- Hero Banner (Auto Dark / Light) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Jensen Yang - Algorithm Intern and Full-Stack AI Developer" src="./assets/hero-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2" />
+  <img alt="Jensen Yang - Algorithm Development Engineer and Full-Stack AI Developer" src="./assets/hero-light.svg?v=2" width="100%" />
 </picture>
 
 <p align="center">
   <a href="mailto:1719369817@qq.com"><img src="https://img.shields.io/badge/Email-1719369817%40qq.com-0D9488?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/PKU--WIAI-Algorithm%20Intern-2563EB?style=flat-square" alt="PKU-WIAI" />
+  <img src="https://img.shields.io/badge/PKU--WIAI-Algorithm%20Engineer-2563EB?style=flat-square" alt="PKU-WIAI" />
   <img src="https://img.shields.io/badge/WIT-M.S.%20in%20CS%20(Rank%20%231)-4F46E5?style=flat-square" alt="WIT" />
   <img src="https://img.shields.io/badge/Location-Wuhan%2C%20China-D97706?style=flat-square" alt="Wuhan" />
 </p>
