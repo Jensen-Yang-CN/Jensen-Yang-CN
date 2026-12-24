@@ -36,15 +36,15 @@
 <!-- Quiet Section Jump Bar -->
 <p align="center">
   <sub>
-    <a href="#current-focus">Current Focus</a>
+    <a href="#-current-focus">Current Focus</a>
     &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-    <a href="#核心相关项目">核心项目</a>
+    <a href="#-核心相关项目">核心项目</a>
     &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-    <a href="#实习经历--北京大学武汉人工智能研究院">实习经历</a>
+    <a href="#-实习经历--北京大学武汉人工智能研究院">实习经历</a>
     &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-    <a href="#教育背景与荣誉奖项">教育与荣誉</a>
+    <a href="#-教育背景与荣誉奖项">教育与荣誉</a>
     &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-    <a href="#技术栈">技术栈</a>
+    <a href="#-技术栈">技术栈</a>
   </sub>
 </p>
 
