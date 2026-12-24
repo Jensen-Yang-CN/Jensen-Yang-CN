@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="392" viewBox="0 0 960 392" fill="none" role="img" aria-label="Tech Stack Bento Matrix: 40 tools across Inference, Post-Training, Agent/RAG, and Full-Stack Engineering">
+  <defs>
+    <clipPath id="tc_01_L"><rect x="0.5" y="0.5" width="308" height="221" rx="16"/></clipPath><clipPath id="tc_02_L"><rect x="325.5" y="0.5" width="309" height="221" rx="16"/></clipPath><clipPath id="tc_03_L"><rect x="651.5" y="0.5" width="308" height="221" rx="16"/></clipPath><clipPath id="tc_04_L"><rect x="0.5" y="238.5" width="959" height="151" rx="16"/></clipPath>
+    <linearGradient id="sh_L" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0062CE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0062CE" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0062CE" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      .num { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; font-variant-numeric: tabular-nums; }
+      .beam { opacity: 0; transform: translateX(0px); }
+      @media (prefers-reduced-motion: no-preference) {
+        .b-0 { opacity: 1; animation: slide3 6.2s ease-in-out 0.0s infinite; }
+        .b-1 { opacity: 1; animation: slide3 6.2s ease-in-out 1.4s infinite; }
+        .b-2 { opacity: 1; animation: slide3 6.2s ease-in-out 2.8s infinite; }
+        .b-3 { opacity: 1; animation: slideW 7.2s ease-in-out 0.8s infinite; }
+        .ic-0 { animation: glowSoft 4.8s ease-in-out 0.0s infinite; }
+        .ic-1 { animation: glowSoft 4.8s ease-in-out 1.2s infinite; }
+        .ic-2 { animation: glowSoft 4.8s ease-in-out 2.4s infinite; }
+        .ic-3 { animation: glowSoft 4.8s ease-in-out 3.6s infinite; }
+      }
+      @keyframes slide3 {
+        0% { transform: translateX(-140px); opacity: 0.1; }
+        50% { opacity: 0.95; }
+        100% { transform: translateX(320px); opacity: 0.1; }
+      }
+      @keyframes slideW {
+        0% { transform: translateX(-200px); opacity: 0.1; }
+        50% { opacity: 0.95; }
+        100% { transform: translateX(960px); opacity: 0.1; }
+      }
+      @keyframes glowSoft {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+  
+  <g clip-path="url(#tc_01_L)">
+    <rect x="0" y="0" width="309" height="222" fill="#F5F5F7" />
+    <rect x="0" y="0.5" width="130" height="2" fill="url(#sh_L)" class="beam b-0" aria-hidden="true" />
+    <rect x="14" y="15" width="26" height="24" rx="7" fill="#E8F1FC" />
+    <text x="27" y="31" text-anchor="middle" class="num" font-size="11" font-weight="700" fill="#0055B3">01</text>
+    <text x="48" y="32" class="sans" font-size="13.5" font-weight="700" fill="#000000">推理与模型服务</text>
+    <text x="294" y="31" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#4A4A4F">8 STACK</text>
+    <line x1="14" y1="45" x2="295" y2="45" stroke="#E5E5EA" stroke-width="0.75" />
+    
+    <rect x="14" y="54" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(23, 63.0)" stroke="#0055B3" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-0" aria-hidden="true">
+      <path d="M9.5 1.5L3 9h4.6l-.9 5.5L13 7H8.4l1.1-5.5z"/>
+    </g>
+    <text x="44" y="75.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">vLLM</text>
+    <rect x="158" y="54" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(167, 63.0)" stroke="#0055B3" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-1" aria-hidden="true">
+      <path d="M8.5 1.8c.4 2.3-1.4 3.4-1.4 5.2a1.7 1.7 0 0 0 3.2.8c.9 1 1.4 2.2 1.4 3.3A3.7 3.7 0 0 1 8 14.7a3.7 3.7 0 0 1-3.7-3.7c0-2.6 2-4.2 3.1-5.8.5-.8.9-2 1.1-3.4z"/>
+    </g>
+    <text x="188" y="75.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">PyTorch BF16</text>
+    <rect x="14" y="96" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(23, 105.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-2" aria-hidden="true">
+      <path d="M2.2 11.4a6.2 6.2 0 1 1 11.6 0"/><path d="M8 9l3.2-3.2"/><circle cx="8" cy="9.4" r="1"/>
+    </g>
+    <text x="44" y="117.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">FastAPI</text>
+    <rect x="158" y="96" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(167, 105.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-3" aria-hidden="true">
+      <path d="M13 6.5A5.2 5.2 0 0 0 4.2 4.3L3 5.5"/><path d="M3 2.5v3h3"/><path d="M3 9.5a5.2 5.2 0 0 0 8.8 2.2L13 10.5"/><path d="M13 13.5v-3h-3"/>
+    </g>
+    <text x="188" y="117.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">asyncio</text>
+    <rect x="14" y="138" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(23, 147.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-0" aria-hidden="true">
+      <path d="M8 1.8l5.5 3v6.4L8 14.2l-5.5-3V4.8L8 1.8z"/><path d="M2.5 4.8L8 7.8l5.5-3M8 7.8v6.4"/>
+    </g>
+    <text x="44" y="159.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Docker</text>
+    <rect x="158" y="138" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(167, 147.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-1" aria-hidden="true">
+      <circle cx="8" cy="8" r="5.2"/><circle cx="8" cy="8" r="1.8"/><path d="M8 1.3v4.9M8 9.8v4.9M2.2 4.6l4.2 2.4M9.6 9l4.2 2.4M13.8 4.6L9.6 7M6.4 9l-4.2 2.4"/>
+    </g>
+    <text x="188" y="159.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Kubernetes</text>
+    <rect x="14" y="180" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(23, 189.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-2" aria-hidden="true">
+      <rect x="3.8" y="3.8" width="8.4" height="8.4" rx="1.6"/><path d="M6.2 1.5v2.3M9.8 1.5v2.3M6.2 12.2v2.3M9.8 12.2v2.3M1.5 6.2h2.3M1.5 9.8h2.3M12.2 6.2h2.3M12.2 9.8h2.3"/>
+    </g>
+    <text x="44" y="201.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">CUDA / uv</text>
+    <rect x="158" y="180" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(167, 189.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-3" aria-hidden="true">
+      <path d="M1.5 8.5h2.6l1.8-4.5 2.4 8 2-5.5 1.3 2h2.9"/>
+    </g>
+    <text x="188" y="201.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">RTF Profiling</text>
+  </g>
+  <rect x="0.5" y="0.5" width="308" height="221" rx="16" stroke="#D1D1D6" stroke-width="0.95" />
+  <g clip-path="url(#tc_02_L)">
+    <rect x="325" y="0" width="310" height="222" fill="#F5F5F7" />
+    <rect x="325" y="0.5" width="130" height="2" fill="url(#sh_L)" class="beam b-1" aria-hidden="true" />
+    <rect x="339" y="15" width="26" height="24" rx="7" fill="#E8F1FC" />
+    <text x="352" y="31" text-anchor="middle" class="num" font-size="11" font-weight="700" fill="#0055B3">02</text>
+    <text x="373" y="32" class="sans" font-size="13.5" font-weight="700" fill="#000000">后训练、蒸馏与评测</text>
+    <text x="620" y="31" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#4A4A4F">8 STACK</text>
+    <line x1="339" y1="45" x2="621" y2="45" stroke="#E5E5EA" stroke-width="0.75" />
+    
+    <rect x="340" y="54" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(349, 63.0)" stroke="#0055B3" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-2" aria-hidden="true">
+      <path d="M8 2L14 5.2 8 8.4 2 5.2 8 2z"/><path d="M2 8.2L8 11.4 14 8.2"/><path d="M2 11.2L8 14.4 14 11.2"/>
+    </g>
+    <text x="370" y="75.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">LoRA</text>
+    <rect x="484" y="54" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(493, 63.0)" stroke="#0055B3" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-3" aria-hidden="true">
+      <path d="M8 1.8l1.4 3.8 3.8 1.4-3.8 1.4L8 12.2 6.6 8.4 2.8 7l3.8-1.4L8 1.8z"/><circle cx="12.5" cy="12.5" r="1.1"/>
+    </g>
+    <text x="514" y="75.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">知识蒸馏</text>
+    <rect x="340" y="96" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(349, 105.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-0" aria-hidden="true">
+      <rect x="2.5" y="2.5" width="11" height="11" rx="2.2"/><path d="M5.5 8h5M8 5.5v5"/>
+    </g>
+    <text x="370" y="117.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">GGUF Q4_K_M</text>
+    <rect x="484" y="96" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(493, 105.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-1" aria-hidden="true">
+      <path d="M3 6h10M3 10h10M6.2 2.5L4.8 13.5M11.2 2.5L9.8 13.5"/>
+    </g>
+    <text x="514" y="117.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">MinHash</text>
+    <rect x="340" y="138" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(349, 147.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-2" aria-hidden="true">
+      <circle cx="4.5" cy="4.5" r="1.7"/><circle cx="11.5" cy="4.5" r="1.7"/><circle cx="4.5" cy="11.5" r="1.7"/><circle cx="11.5" cy="11.5" r="1.7"/>
+    </g>
+    <text x="370" y="159.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">子模覆盖</text>
+    <rect x="484" y="138" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(493, 147.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-3" aria-hidden="true">
+      <path d="M1.5 8s2.6-4.5 6.5-4.5S14.5 8 14.5 8s-2.6 4.5-6.5 4.5S1.5 8 1.5 8z"/><circle cx="8" cy="8" r="2"/>
+    </g>
+    <text x="514" y="159.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">CLIP / SigLIP</text>
+    <rect x="340" y="180" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(349, 189.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-0" aria-hidden="true">
+      <circle cx="7" cy="7" r="4.5"/><path d="M10.4 10.4L14 14"/>
+    </g>
+    <text x="370" y="201.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">BGE-M3</text>
+    <rect x="484" y="180" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(493, 189.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-1" aria-hidden="true">
+      <path d="M2.5 4.2h11M4.5 8h7M6.5 11.8h3"/>
+    </g>
+    <text x="514" y="201.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Reranker</text>
+  </g>
+  <rect x="325.5" y="0.5" width="309" height="221" rx="16" stroke="#D1D1D6" stroke-width="0.95" />
+  <g clip-path="url(#tc_03_L)">
+    <rect x="651" y="0" width="309" height="222" fill="#F5F5F7" />
+    <rect x="651" y="0.5" width="130" height="2" fill="url(#sh_L)" class="beam b-2" aria-hidden="true" />
+    <rect x="665" y="15" width="26" height="24" rx="7" fill="#E8F1FC" />
+    <text x="678" y="31" text-anchor="middle" class="num" font-size="11" font-weight="700" fill="#0055B3">03</text>
+    <text x="699" y="32" class="sans" font-size="13.5" font-weight="700" fill="#000000">Agent 与检索系统</text>
+    <text x="945" y="31" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#4A4A4F">8 STACK</text>
+    <line x1="665" y1="45" x2="946" y2="45" stroke="#E5E5EA" stroke-width="0.75" />
+    
+    <rect x="665" y="54" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(674, 63.0)" stroke="#0055B3" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-0" aria-hidden="true">
+      <circle cx="8" cy="8" r="5.5"/><circle cx="8" cy="8" r="1.6"/><path d="M8 2.5v3.9M8 9.6v3.9M3.2 5.2l3.4 2M9.4 8.8l3.4 2"/>
+    </g>
+    <text x="695" y="75.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Qwen3</text>
+    <rect x="809" y="54" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(818, 63.0)" stroke="#0055B3" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-1" aria-hidden="true">
+      <circle cx="3.5" cy="4.2" r="1.7"/><circle cx="12.5" cy="4.2" r="1.7"/><circle cx="8" cy="12" r="1.7"/><path d="M5.2 4.2h5.6M4.4 5.7l2.7 4.7M11.6 5.7L8.9 10.4"/>
+    </g>
+    <text x="839" y="75.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Dify</text>
+    <rect x="665" y="96" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(674, 105.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-2" aria-hidden="true">
+      <path d="M10.5 2.5a3.2 3.2 0 0 0-3.1 4.1L2.6 11.4l2 2 4.8-4.8a3.2 3.2 0 0 0 4.1-3.1l-2.2 1.2-1.8-1.8 1-2.4z"/>
+    </g>
+    <text x="695" y="117.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Function Call</text>
+    <rect x="809" y="96" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(818, 105.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-3" aria-hidden="true">
+      <path d="M5.8 2.5C4.4 2.5 4 3.4 4 4.6v1.8c0 .8-.5 1.4-1.4 1.6.9.2 1.4.8 1.4 1.6v1.8c0 1.2.4 2.1 1.8 2.1"/><path d="M10.2 2.5c1.4 0 1.8.9 1.8 2.1v1.8c0 .8.5 1.4 1.4 1.6-.9.2-1.4.8-1.4 1.6v1.8c0 1.2-.4 2.1-1.8 2.1"/>
+    </g>
+    <text x="839" y="117.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">JSON Schema</text>
+    <rect x="665" y="138" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(674, 147.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-0" aria-hidden="true">
+      <path d="M4 2h5.2l3.3 3.3V14H4V2z"/><path d="M9 2v3.5h3.5M6 9h4.5M6 11.5h3"/>
+    </g>
+    <text x="695" y="159.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">BM25</text>
+    <rect x="809" y="138" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(818, 147.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-1" aria-hidden="true">
+      <circle cx="4.5" cy="3.8" r="1.5"/><circle cx="11.5" cy="3.8" r="1.5"/><circle cx="8" cy="12.2" r="1.5"/><path d="M4.5 5.3v1.2a2.5 2.5 0 0 0 2.5 2.5h2a2.5 2.5 0 0 0 2.5-2.5V5.3M8 9v1.7"/>
+    </g>
+    <text x="839" y="159.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">RRF</text>
+    <rect x="665" y="180" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(674, 189.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-2" aria-hidden="true">
+      <ellipse cx="8" cy="4" rx="5" ry="2"/><path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
+    </g>
+    <text x="695" y="201.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Milvus Lite</text>
+    <rect x="809" y="180" width="136" height="34" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(818, 189.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-3" aria-hidden="true">
+      <circle cx="4" cy="11" r="1.7"/><circle cx="8" cy="3.5" r="1.7"/><circle cx="12" cy="11" r="1.7"/><path d="M5.7 11h4.6M4.8 9.5L7.2 5M11.2 9.5L8.8 5"/>
+    </g>
+    <text x="839" y="201.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Neo4j</text>
+  </g>
+  <rect x="651.5" y="0.5" width="308" height="221" rx="16" stroke="#D1D1D6" stroke-width="0.95" />
+  <g clip-path="url(#tc_04_L)">
+    <rect x="0" y="238" width="960" height="152" fill="#F5F5F7" />
+    <rect x="0" y="238.5" width="200" height="2" fill="url(#sh_L)" class="beam b-3" aria-hidden="true" />
+    <rect x="16" y="253" width="26" height="24" rx="7" fill="#E8F1FC" />
+    <text x="29" y="269" text-anchor="middle" class="num" font-size="11" font-weight="700" fill="#0055B3">04</text>
+    <text x="50" y="270" class="sans" font-size="13.5" font-weight="700" fill="#000000">视觉、语言与全栈工程</text>
+    <text x="944" y="269" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#4A4A4F">16 STACK</text>
+    <line x1="16" y1="283" x2="944" y2="283" stroke="#E5E5EA" stroke-width="0.75" />
+    
+    <rect x="16" y="294" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(25, 304.0)" stroke="#0055B3" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-0" aria-hidden="true">
+      <path d="M8 2.2H5.6A1.8 1.8 0 0 0 3.8 4v2.3h4.2"/><path d="M8 13.8h2.4a1.8 1.8 0 0 0 1.8-1.8V9.7H8"/><rect x="2.2" y="5.8" width="11.6" height="4.4" rx="1.6"/><circle cx="5.8" cy="4" r="0.45"/><circle cx="10.2" cy="12" r="0.45"/>
+    </g>
+    <text x="46" y="316.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Python</text>
+    <rect x="133" y="294" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(142, 304.0)" stroke="#0055B3" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-1" aria-hidden="true">
+      <path d="M5 4.2L1.8 8 5 11.8M11 4.2L14.2 8 11 11.8M9.2 3L6.8 13"/>
+    </g>
+    <text x="163" y="316.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">C++</text>
+    <rect x="250" y="294" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(259, 304.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-2" aria-hidden="true">
+      <path d="M3 2.5h10L7.8 8 13 13.5H3V2.5z"/>
+    </g>
+    <text x="280" y="316.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Kotlin</text>
+    <rect x="367" y="294" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(376, 304.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-3" aria-hidden="true">
+      <path d="M3 6.5h8v3.8a3.2 3.2 0 0 1-3.2 3.2H6.2A3.2 3.2 0 0 1 3 10.3V6.5z"/><path d="M11 7.5h1.6a1.7 1.7 0 0 1 0 3.4H11M5.5 2.5v2M8.5 2.5v2"/>
+    </g>
+    <text x="397" y="316.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Java</text>
+    <rect x="484" y="294" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(493, 304.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-0" aria-hidden="true">
+      <rect x="2.5" y="2.5" width="11" height="11" rx="2"/><path d="M7.2 6.5v3.8a1.2 1.2 0 0 1-2.2.6M11.3 7.2c-.6-.6-2-.5-2 .5 0 1.2 2.2.9 2.2 2.2 0 .9-1.3 1.4-2.3.7"/>
+    </g>
+    <text x="514" y="316.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">JavaScript</text>
+    <rect x="601" y="294" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(610, 304.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-1" aria-hidden="true">
+      <path d="M2 3h2.6L8 9.2 11.4 3H14L8 13.5 2 3z"/><path d="M5.4 3L8 7.5 10.6 3"/>
+    </g>
+    <text x="631" y="316.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Vue 3</text>
+    <rect x="718" y="294" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(727, 304.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-2" aria-hidden="true">
+      <path d="M8 1.8l5.4 3.1v6.2L8 14.2l-5.4-3.1V4.9L8 1.8z"/><circle cx="8" cy="8" r="1.5"/>
+    </g>
+    <text x="748" y="316.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Node.js</text>
+    <rect x="835" y="294" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(844, 304.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-3" aria-hidden="true">
+      <path d="M13.2 2.8C7.5 2.8 3.2 6.1 3.2 11.8c0 0 0 1.4 1.4 1.4 5.7 0 8.6-4.7 8.6-10.4z"/><path d="M3.2 12.8L9 7"/>
+    </g>
+    <text x="865" y="316.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Spring Boot</text>
+    <rect x="16" y="338" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(25, 348.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-0" aria-hidden="true">
+      <rect x="2" y="2.5" width="4" height="3.5" rx="0.8"/><rect x="10" y="2.5" width="4" height="3.5" rx="0.8"/><rect x="6" y="10.2" width="4" height="3.5" rx="0.8"/><path d="M4 6v2h8V6M8 8v2.2"/>
+    </g>
+    <text x="46" y="360.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Netty</text>
+    <rect x="133" y="338" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(142, 348.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-1" aria-hidden="true">
+      <circle cx="8" cy="8" r="5.5"/><path d="M1.8 8h2.5M11.7 8h2.5M8 1.8v2.5M8 11.7v2.5"/><circle cx="8" cy="8" r="1.4"/>
+    </g>
+    <text x="163" y="360.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">YOLOv8/v11</text>
+    <rect x="250" y="338" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(259, 348.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-2" aria-hidden="true">
+      <path d="M2.2 5.2h2.4l1.1-1.7h4.6l1.1 1.7h2.4a1.2 1.2 0 0 1 1.2 1.2v6a1.2 1.2 0 0 1-1.2 1.2H2.2A1.2 1.2 0 0 1 1 12.4v-6a1.2 1.2 0 0 1 1.2-1.2z"/><circle cx="8" cy="9.2" r="2.4"/>
+    </g>
+    <text x="280" y="360.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">OpenCV</text>
+    <rect x="367" y="338" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(376, 348.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-3" aria-hidden="true">
+      <path d="M8 2l5.2 2.8v6.4L8 14l-5.2-2.8V4.8L8 2z"/><circle cx="8" cy="5.5" r="0.8"/><circle cx="5.2" cy="10" r="0.8"/><circle cx="10.8" cy="10" r="0.8"/>
+    </g>
+    <text x="397" y="360.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">PCL / SLAM</text>
+    <rect x="484" y="338" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(493, 348.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-0" aria-hidden="true">
+      <ellipse cx="8" cy="4" rx="5" ry="2"/><path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>
+    </g>
+    <text x="514" y="360.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">MySQL</text>
+    <rect x="601" y="338" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(610, 348.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-1" aria-hidden="true">
+      <path d="M8 2.2l5.5 2.8L8 7.8 2.5 5 8 2.2z"/><path d="M2.5 8L8 10.8 13.5 8"/><path d="M2.5 11L8 13.8 13.5 11"/>
+    </g>
+    <text x="631" y="360.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Redis</text>
+    <rect x="718" y="338" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(727, 348.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-2" aria-hidden="true">
+      <rect x="2" y="2.8" width="12" height="10.4" rx="1.8"/><path d="M2 6h12M5 4.4h.2M7.2 4.4h.2"/>
+    </g>
+    <text x="748" y="360.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Qt</text>
+    <rect x="835" y="338" width="109" height="36" rx="10" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="0.85" />
+    <g transform="translate(844, 348.0)" stroke="#4A4A4F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" class="ic-p ic-3" aria-hidden="true">
+      <circle cx="5" cy="4" r="1.4"/><circle cx="5" cy="12" r="1.4"/><circle cx="11.2" cy="6.5" r="1.4"/><path d="M5 5.4v5.2M11.2 7.9c0 2.1-1.6 3.5-4.8 3.8"/>
+    </g>
+    <text x="865" y="360.0" class="sans" font-size="11" font-weight="500" fill="#1D1D1F">Git</text>
+  </g>
+  <rect x="0.5" y="238.5" width="959" height="151" rx="16" stroke="#D1D1D6" stroke-width="0.95" />
+</svg>

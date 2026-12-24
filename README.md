@@ -210,13 +210,13 @@
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/cpu-dark.svg?v=1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/cpu-light.svg?v=1" /><img src="./assets/icons/cpu-light.svg?v=1" alt="" width="18" height="18" align="absmiddle" /></picture> 技术栈
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,kotlin,java,js,vue,pytorch,opencv,fastapi,spring,nodejs,mysql,redis,docker,qt,git&amp;perline=8&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cpp,kotlin,java,js,vue,pytorch,opencv,fastapi,spring,nodejs,mysql,redis,docker,qt,git&amp;perline=8&amp;theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,cpp,kotlin,java,js,vue,pytorch,opencv,fastapi,spring,nodejs,mysql,redis,docker,qt,git&amp;perline=8&amp;theme=light" alt="Tech Stack Icons" />
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech/stack-dark.svg?v=1" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech/stack-light.svg?v=1" />
+  <img alt="Tech Stack Bento Matrix: 40 tools across Inference, Post-Training, Agent/RAG, and Full-Stack Engineering" src="./assets/tech/stack-light.svg?v=1" width="100%" />
+</picture>
+
+<br />
 
 | 领域 | 常用技术与工具 |
 | :--- | :--- |
