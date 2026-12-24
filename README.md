@@ -1,8 +1,8 @@
 <!-- Hero Banner (Apple HIG · Auto Dark / Light) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=3" />
-  <img alt="Jensen Yang - Algorithm Development Engineer and Full-Stack AI Developer" src="./assets/hero-light.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=4" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=4" />
+  <img alt="Jensen Yang - Algorithm Development Engineer and Full-Stack AI Developer" src="./assets/hero-light.svg?v=4" width="100%" />
 </picture>
 
 <br />
@@ -50,7 +50,7 @@
 
 ---
 
-## Current Focus
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/focus-dark.svg?v=1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/focus-light.svg?v=1" /><img src="./assets/icons/focus-light.svg?v=1" alt="" width="18" height="18" align="absmiddle" /></picture> Current Focus
 
 - **LLM Post-Training & Knowledge Distillation** — 双教师标注蒸馏、LoRA 微调与小模型量化（[`Mova-AI`](https://github.com/Jensen-Yang-CN/Mova-AI)）
 - **Efficient Inference, vLLM Serving & Profiling** — `vLLM` 多路并行、GPU 显存 / 延迟压测与并发服务封装（[`IndexTTS_2.5`](https://github.com/Jensen-Yang-CN/IndexTTS_2.5#my-contributions)、[`Dify-modular-emr-workflow`](https://github.com/Jensen-Yang-CN/Dify-modular-emr-workflow)）
@@ -60,14 +60,14 @@
 
 <!-- Key Metrics Bento Strip (Apple Summary Pattern · Auto Dark / Light) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg?v=1" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg?v=1" />
-  <img alt="Key Engineering Metrics: 100% JSON Validity, -24% RTF, 113 AutoResearch Runs, -75.3% Preprocessing Tokens" src="./assets/metrics-light.svg?v=1" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg?v=2" />
+  <img alt="Key Engineering Metrics: 100% JSON Validity, -24% RTF, 113 AutoResearch Runs, -75.3% Preprocessing Tokens" src="./assets/metrics-light.svg?v=2" width="100%" />
 </picture>
 
 ---
 
-## 核心相关项目
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/layers-dark.svg?v=1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/layers-light.svg?v=1" /><img src="./assets/icons/layers-light.svg?v=1" alt="" width="18" height="18" align="absmiddle" /></picture> 核心相关项目
 
 <table>
   <tr>
@@ -118,7 +118,7 @@
 
 ---
 
-## 实习经历 · 北京大学武汉人工智能研究院
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/briefcase-dark.svg?v=1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/briefcase-light.svg?v=1" /><img src="./assets/icons/briefcase-light.svg?v=1" alt="" width="18" height="18" align="absmiddle" /></picture> 实习经历 · 北京大学武汉人工智能研究院
 
 <p><b>算法开发工程师</b> &nbsp;&middot;&nbsp; <code>2026.08 – 至今</code> &nbsp;&middot;&nbsp; 武汉</p>
 
@@ -164,7 +164,7 @@
 
 ---
 
-## 教育背景与荣誉奖项
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/award-dark.svg?v=1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/award-light.svg?v=1" /><img src="./assets/icons/award-light.svg?v=1" alt="" width="18" height="18" align="absmiddle" /></picture> 教育背景与荣誉奖项
 
 | 院校与专业 | 时间 | 学术与核心课程 |
 | :--- | :---: | :--- |
@@ -188,7 +188,7 @@
 
 ---
 
-## 技术栈
+## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/cpu-dark.svg?v=1" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/cpu-light.svg?v=1" /><img src="./assets/icons/cpu-light.svg?v=1" alt="" width="18" height="18" align="absmiddle" /></picture> 技术栈
 
 <p align="center">
   <picture>
