@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="148" viewBox="0 0 440 148" fill="none" role="img" aria-label="Mova-AI: JSON validity 86.8% to 100%">
+  <defs>
+    <clipPath id="pc_mova_L">
+      <rect x="0.5" y="0.5" width="439" height="147" rx="16" />
+    </clipPath>
+    <linearGradient id="ps_mova_L" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0062CE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0062CE" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0062CE" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      .num { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; font-variant-numeric: tabular-nums; }
+      .top-beam { opacity: 0; transform: translateX(0px); }
+      @media (prefers-reduced-motion: no-preference) {
+        .top-beam { opacity: 1; animation: beamX 5.2s ease-in-out infinite; }
+        
+      .fill-after { transform-box: fill-box; transform-origin: left center; animation: barGrow 0.9s cubic-bezier(0.32, 0.72, 0, 1) 0.15s backwards; }
+      .pulse-dot { animation: dotP 2.4s ease-in-out infinite; }
+      @keyframes barGrow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+      @keyframes dotP { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    
+      }
+      @keyframes beamX {
+        0% { transform: translateX(-180px); opacity: 0.1; }
+        50% { opacity: 0.9; }
+        100% { transform: translateX(420px); opacity: 0.1; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#pc_mova_L)">
+    <rect x="0" y="0" width="440" height="148" fill="#F5F5F7" />
+    <rect x="0" y="0.5" width="160" height="2" fill="url(#ps_mova_L)" class="top-beam" aria-hidden="true" />
+    
+    <!-- Subtle Top Row -->
+    <rect x="18" y="16" width="108" height="22" rx="11" fill="#E8F1FC" />
+    <text x="72" y="31" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#0055B3">蒸馏 · 后训练 · 量化</text>
+    <rect x="334" y="16" width="88" height="22" rx="11" fill="#FFFFFF" stroke="#D1D1D6" stroke-width="0.75" />
+    <circle cx="348" cy="27" r="2.6" fill="#0062CE" class="pulse-dot" />
+    <text x="385" y="31" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#1D1D1F">国赛三等奖</text>
+
+    <!-- Title -->
+    <text x="18" y="65" class="sans" font-size="22" font-weight="700" letter-spacing="-0.02em" fill="#000000">Mova-AI</text>
+    <text x="18" y="84" class="mono" font-size="11" fill="#4A4A4F">Qwen3-0.6B LoRA &#183; GGUF Q4_K_M &#183; 397 MB</text>
+
+    <!-- Right Headline Metric -->
+    <text x="422" y="66" text-anchor="end" class="num" font-size="28" font-weight="700" letter-spacing="-0.025em" fill="#0062CE">100%</text>
+    <text x="422" y="84" text-anchor="end" class="sans" font-size="11" font-weight="500" fill="#4A4A4F">JSON 合法率 (&#8593; from 86.8%)</text>
+
+    <!-- Before / After Comparison Bars -->
+    <text x="18" y="110" class="sans" font-size="10.5" font-weight="600" fill="#4A4A4F">BASE</text>
+    <rect x="58" y="102" width="212" height="7" rx="3.5" fill="#E5E5EA" />
+    <rect x="58" y="102" width="184" height="7" rx="3.5" fill="#4A4A4F" opacity="0.48" />
+    <text x="278" y="110" class="num" font-size="10.5" font-weight="600" fill="#4A4A4F">86.8%</text>
+
+    <text x="18" y="129" class="sans" font-size="10.5" font-weight="600" fill="#0055B3">LORA</text>
+    <rect x="58" y="121" width="212" height="7" rx="3.5" fill="#E5E5EA" />
+    <rect x="58" y="121" width="212" height="7" rx="3.5" fill="#0062CE" class="fill-after" />
+    <text x="278" y="129" class="num" font-size="10.5" font-weight="700" fill="#0055B3">100.0%</text>
+
+    <text x="422" y="110" text-anchor="end" class="mono" font-size="10.5" fill="#4A4A4F">scene 99.6%</text>
+    <text x="422" y="129" text-anchor="end" class="mono" font-size="10.5" fill="#4A4A4F">slot F1 96.3%</text>
+    
+  </g>
+  <rect x="0.5" y="0.5" width="439" height="147" rx="16" stroke="#D1D1D6" stroke-width="1" />
+</svg>

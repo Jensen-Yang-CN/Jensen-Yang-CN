@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="62" viewBox="0 0 900 62" fill="none" role="img" aria-label="03 医院智能导诊多轮对话流重构">
+  <defs>
+    <clipPath id="tk_03_D">
+      <rect x="0.5" y="0.5" width="899" height="61" rx="13" />
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      .num { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; font-variant-numeric: tabular-nums; }
+      @media (prefers-reduced-motion: no-preference) {
+        
+          .rt { animation: rf 2.2s linear infinite; }
+          @keyframes rf { from { stroke-dashoffset: 24; } to { stroke-dashoffset: -30; } }
+        
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#tk_03_D)">
+    <rect x="0" y="0" width="900" height="62" fill="#161618" />
+    <rect x="0" y="16" width="3" height="30" rx="1.5" fill="#3F9EFF" />
+
+    <!-- Track Number Pill -->
+    <rect x="18" y="15" width="36" height="32" rx="9" fill="#16263A" />
+    <text x="36" y="36" text-anchor="middle" class="num" font-size="14" font-weight="700" fill="#6BB8FF">03</text>
+
+    <!-- Title & Tech Subtitle -->
+    <text x="68" y="29" class="sans" font-size="15.5" font-weight="700" fill="#FFFFFF">医院智能导诊多轮对话流重构</text>
+    <text x="68" y="47" class="mono" font-size="11" fill="#AEAEB2">Dify &#183; vLLM &#183; RAG &#183; BGE-M3 &#183; Reranker</text>
+
+    <!-- Right Mini Animated Graphic + KPI Pill -->
+    
+        <circle cx="680" cy="31" r="3" fill="#3F9EFF" />
+        <path d="M684 31 L730 22" stroke="#38383A" stroke-width="1.2" />
+        <path d="M684 31 L730 31" stroke="#38383A" stroke-width="1.2" />
+        <path d="M684 31 L730 40" stroke="#38383A" stroke-width="1.2" />
+        <path d="M684 31 L730 31" stroke="#3F9EFF" stroke-width="1.7" stroke-dasharray="14 40" stroke-linecap="round" class="rt" />
+        <circle cx="732" cy="22" r="2.2" fill="#AEAEB2" fill-opacity="0.55" />
+        <circle cx="732" cy="31" r="2.6" fill="#3F9EFF" />
+        <circle cx="732" cy="40" r="2.2" fill="#AEAEB2" fill-opacity="0.55" />
+        
+    <rect x="746" y="17" width="136" height="28" rx="14" fill="#1C1C1E" stroke="#38383A" stroke-width="0.85" />
+    <text x="814" y="35" text-anchor="middle" class="num" font-size="12" font-weight="700" fill="#6BB8FF">&#8722;75.3% &#183; 3.8&#215;</text>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="61" rx="13" stroke="#38383A" stroke-width="0.9" />
+</svg>

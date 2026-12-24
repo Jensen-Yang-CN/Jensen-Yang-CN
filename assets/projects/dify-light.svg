@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="148" viewBox="0 0 440 148" fill="none" role="img" aria-label="Dify Medical and EMR: -75.3% tokens and 3.8x peak speedup">
+  <defs>
+    <clipPath id="pc_dify_L">
+      <rect x="0.5" y="0.5" width="439" height="147" rx="16" />
+    </clipPath>
+    <linearGradient id="ps_dify_L" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0062CE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0062CE" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0062CE" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      .num { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; font-variant-numeric: tabular-nums; }
+      .top-beam { opacity: 0; transform: translateX(0px); }
+      @media (prefers-reduced-motion: no-preference) {
+        .top-beam { opacity: 1; animation: beamX 5.2s ease-in-out infinite; }
+        
+      .pkt { animation: pktFlow 2.6s linear infinite; }
+      .pkt2 { animation: pktFlow 2.6s linear 0.85s infinite; }
+      .pkt3 { animation: pktFlow 2.6s linear 1.70s infinite; }
+      @keyframes pktFlow { from { stroke-dashoffset: 36; } to { stroke-dashoffset: -36; } }
+    
+      }
+      @keyframes beamX {
+        0% { transform: translateX(-180px); opacity: 0.1; }
+        50% { opacity: 0.9; }
+        100% { transform: translateX(420px); opacity: 0.1; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#pc_dify_L)">
+    <rect x="0" y="0" width="440" height="148" fill="#F5F5F7" />
+    <rect x="0" y="0.5" width="160" height="2" fill="url(#ps_dify_L)" class="top-beam" aria-hidden="true" />
+    
+    <rect x="18" y="16" width="114" height="22" rx="11" fill="#E8F1FC" />
+    <text x="75" y="31" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#0055B3">vLLM 路由 · 并发</text>
+    <rect x="342" y="16" width="80" height="22" rx="11" fill="#FFFFFF" stroke="#D1D1D6" stroke-width="0.75" />
+    <text x="382" y="31" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#1D1D1F">5 路并行</text>
+
+    <text x="18" y="65" class="sans" font-size="21" font-weight="700" letter-spacing="-0.02em" fill="#000000">Dify Medical &amp; EMR</text>
+    <text x="18" y="84" class="mono" font-size="11" fill="#4A4A4F">19 模块 &#183; 726 校验节点 &#183; 4.19s 稀疏病例</text>
+
+    <text x="422" y="66" text-anchor="end" class="num" font-size="28" font-weight="700" letter-spacing="-0.025em" fill="#0062CE">&#8722;75.3%</text>
+    <text x="422" y="84" text-anchor="end" class="sans" font-size="11" font-weight="500" fill="#4A4A4F">预处理 Token (2526&#8594;625)</text>
+
+    <!-- Parallel Routing Flow Diagram -->
+    <rect x="18" y="99" width="248" height="33" rx="9" fill="#FFFFFF" stroke="#D1D1D6" stroke-width="0.75" />
+    <rect x="28" y="108" width="44" height="15" rx="4" fill="#E8F1FC" />
+    <text x="50" y="119" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#0055B3">Route</text>
+
+    <path d="M74 115.5 C106 115.5, 114 106, 150 106" stroke="#D1D1D6" stroke-width="1.2" />
+    <path d="M74 115.5 L150 115.5" stroke="#D1D1D6" stroke-width="1.2" />
+    <path d="M74 115.5 C106 115.5, 114 125, 150 125" stroke="#D1D1D6" stroke-width="1.2" />
+
+    <path d="M74 115.5 C106 115.5, 114 106, 150 106" stroke="#0062CE" stroke-width="1.6" stroke-dasharray="12 60" stroke-linecap="round" class="pkt" />
+    <path d="M74 115.5 L150 115.5" stroke="#0062CE" stroke-width="1.6" stroke-dasharray="12 60" stroke-linecap="round" class="pkt2" />
+    <path d="M74 115.5 C106 115.5, 114 125, 150 125" stroke="#0062CE" stroke-width="1.6" stroke-dasharray="12 60" stroke-linecap="round" class="pkt3" />
+
+    <rect x="152" y="102" width="42" height="8" rx="3" fill="#0062CE" fill-opacity="0.88" />
+    <rect x="152" y="111.5" width="42" height="8" rx="3" fill="#0062CE" fill-opacity="0.64" />
+    <rect x="152" y="121" width="42" height="8" rx="3" fill="#0062CE" fill-opacity="0.42" />
+    <text x="228" y="119" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#000000">vLLM</text>
+
+    <!-- Speedup Chip -->
+    <rect x="278" y="99" width="144" height="33" rx="9" fill="#FFFFFF" stroke="#D1D1D6" stroke-width="0.75" />
+    <text x="350" y="113" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#4A4A4F">E2E LATENCY</text>
+    <text x="350" y="126" text-anchor="middle" class="num" font-size="11.5" font-weight="700" fill="#0055B3">5.86&#8594;3.17s (3.8&#215;)</text>
+    
+  </g>
+  <rect x="0.5" y="0.5" width="439" height="147" rx="16" stroke="#D1D1D6" stroke-width="1" />
+</svg>
