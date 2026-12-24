@@ -1,96 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="226" viewBox="0 0 960 226" fill="none" role="img" aria-label="Jensen Yang - Algorithm Development Engineer and Full-Stack AI Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" fill="none" role="img" aria-label="Jensen Yang - Algorithm Development Engineer and Full-Stack AI Developer">
   <defs>
-    <linearGradient id="topAccentDark" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#14B8A6" />
-      <stop offset="52%" stop-color="#38BDF8" />
-      <stop offset="100%" stop-color="#FBBF24" />
-    </linearGradient>
-    <radialGradient id="glowTealDark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 35) rotate(25) scale(380 230)">
-      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="glowBlueDark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(820 50) rotate(155) scale(400 250)">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.26" />
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="glowAmberDark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(880 212) rotate(180) scale(260 150)">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
-    </radialGradient>
-    <clipPath id="cardClipDark">
-      <rect x="0.5" y="0.5" width="959" height="225" rx="14" />
+    <clipPath id="outerClipD">
+      <rect x="0.5" y="0.5" width="959" height="235" rx="22" />
     </clipPath>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Helvetica Neue', Arial, sans-serif; }
-      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClipDark)">
-    <!-- Rich Subtle Gradient Canvas -->
-    <rect x="0" y="0" width="960" height="226" fill="#0F141C" />
-    <rect x="0" y="0" width="960" height="226" fill="url(#glowTealDark)" />
-    <rect x="0" y="0" width="960" height="226" fill="url(#glowBlueDark)" />
-    <rect x="0" y="0" width="960" height="226" fill="url(#glowAmberDark)" />
-
-    <!-- Top Spectrum Accent Line -->
-    <rect x="0" y="0" width="960" height="3.5" fill="url(#topAccentDark)" />
-
-    <!-- Decorative Minimal Rings (right side, whisper soft) -->
-    <circle cx="845" cy="118" r="118" stroke="#2DD4BF" stroke-opacity="0.11" stroke-width="1" />
-    <circle cx="845" cy="118" r="78" stroke="#60A5FA" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 6" />
-    <circle cx="745" cy="52" r="5" fill="#2DD4BF" fill-opacity="0.5" />
-    <circle cx="916" cy="166" r="4" fill="#FBBF24" fill-opacity="0.55" />
+  <g clip-path="url(#outerClipD)">
+    <!-- Apple Dark systemGroupedBackground -->
+    <rect x="0" y="0" width="960" height="236" fill="#000000" />
 
     <!-- Left Content -->
-    <g transform="translate(46, 0)">
-      <!-- Status Pill -->
-      <rect x="0" y="34" width="258" height="26" rx="13" fill="#0F2925" stroke="#115E59" stroke-width="1" />
-      <circle cx="15" cy="47" r="4" fill="#34D399" />
-      <text x="27" y="51" class="sans" font-size="11.5" font-weight="600" fill="#6EE7B7">算法开发工程师 &#183; 北大武汉人工智能研究院</text>
+    <g transform="translate(36, 0)">
+      <!-- Calm Status Pill (green dot paired with text, never color alone) -->
+      <rect x="0" y="34" width="258" height="28" rx="14" fill="#1C1C1E" stroke="#38383A" stroke-width="0.75" />
+      <circle cx="15" cy="48" r="4" fill="#30D158" />
+      <text x="27" y="52.5" class="sans" font-size="12" font-weight="600" fill="#FFFFFF">算法开发工程师 &#183; 北大武汉人工智能研究院</text>
 
-      <!-- Name -->
-      <text x="0" y="106" class="sans" font-size="40" font-weight="700" letter-spacing="-0.03em" fill="#F8FAFC">Jensen Yang<tspan dx="14" font-size="20" font-weight="500" letter-spacing="0" fill="#94A3B8">&#26472;&#39567;&#26480;</tspan></text>
+      <!-- Large Title -->
+      <text x="0" y="109" class="sans" font-size="38" font-weight="700" letter-spacing="-0.025em" fill="#FFFFFF">Jensen Yang<tspan dx="14" font-size="20" font-weight="400" letter-spacing="0" fill="#AEAEB2">杨骏杰</tspan></text>
 
-      <!-- Subtitle -->
-      <text x="0" y="138" class="sans" font-size="15.5" font-weight="500" fill="#CBD5E1">专注于大模型工程化落地与全栈开发 &#183; 武汉工程大学硕士在读</text>
+      <!-- Subhead -->
+      <text x="0" y="141" class="sans" font-size="15" font-weight="400" fill="#AEAEB2">专注于大模型工程化落地与全栈开发 &#183; 武汉工程大学硕士在读</text>
 
-      <!-- Soft Tinted Focus Chips -->
-      <g transform="translate(0, 162)">
-        <rect x="0" y="0" width="114" height="28" rx="8" fill="#132D2E" stroke="#1D5B5C" stroke-width="1" />
-        <text x="57" y="18" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#5EEAD4">LLM &amp; Agent</text>
+      <!-- Neutral Apple-Style Focus Pills (Single Accent Discipline) -->
+      <g transform="translate(0, 168)">
+        <rect x="0" y="0" width="110" height="30" rx="15" fill="#16263A" />
+        <text x="55" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#6BB8FF">LLM &amp; Agent</text>
 
-        <rect x="124" y="0" width="120" height="28" rx="8" fill="#152542" stroke="#254C8A" stroke-width="1" />
-        <text x="184" y="18" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#93C5FD">RAG &amp; Workflow</text>
+        <rect x="120" y="0" width="124" height="30" rx="15" fill="#1C1C1E" stroke="#38383A" stroke-width="0.75" />
+        <text x="182" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="500" fill="#F2F2F7">RAG &amp; Workflow</text>
 
-        <rect x="254" y="0" width="122" height="28" rx="8" fill="#1E2140" stroke="#3B3F87" stroke-width="1" />
-        <text x="315" y="18" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#A5B4FC">LoRA &amp; Edge AI</text>
+        <rect x="254" y="0" width="122" height="30" rx="15" fill="#1C1C1E" stroke="#38383A" stroke-width="0.75" />
+        <text x="315" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="500" fill="#F2F2F7">LoRA &amp; Edge AI</text>
 
-        <rect x="386" y="0" width="116" height="28" rx="8" fill="#2E2514" stroke="#6B4F1C" stroke-width="1" />
-        <text x="444" y="18" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FCD34D">Full-Stack Dev</text>
+        <rect x="386" y="0" width="116" height="30" rx="15" fill="#1C1C1E" stroke="#38383A" stroke-width="0.75" />
+        <text x="444" y="19.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="500" fill="#F2F2F7">Full-Stack Dev</text>
       </g>
     </g>
 
-    <!-- Right Clean Focus Card -->
-    <g transform="translate(650, 32)">
-      <rect x="0" y="0" width="268" height="162" rx="12" fill="#161C26" fill-opacity="0.90" stroke="#2D3748" stroke-width="1" />
-      <text x="20" y="28" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.06em" fill="#94A3B8">CURRENT FOCUS</text>
-      <line x1="20" y1="40" x2="248" y2="40" stroke="#232B38" stroke-width="1" />
+    <!-- Right Inset Grouped Card (Apple Settings Pattern) -->
+    <g transform="translate(612, 22)">
+      <rect x="0" y="0" width="326" height="192" rx="18" fill="#1C1C1E" stroke="#38383A" stroke-width="0.75" />
 
-      <circle cx="26" cy="61" r="3.5" fill="#2DD4BF" />
-      <text x="39" y="65" class="sans" font-size="12.5" font-weight="500" fill="#E2E8F0">Dify / vLLM 医疗对话与病历流</text>
+      <!-- Header -->
+      <text x="20" y="29" class="sans" font-size="11.5" font-weight="600" letter-spacing="0.04em" fill="#AEAEB2">CURRENT FOCUS</text>
+      <line x1="20" y1="42" x2="326" y2="42" stroke="#38383A" stroke-width="0.75" />
 
-      <circle cx="26" cy="87" r="3.5" fill="#60A5FA" />
-      <text x="39" y="91" class="sans" font-size="12.5" font-weight="500" fill="#E2E8F0">LLM 驱动的 AutoResearch 闭环</text>
+      <!-- Row 1 -->
+      <circle cx="28" cy="64" r="3.5" fill="#3F9EFF" />
+      <text x="42" y="68.5" class="sans" font-size="13.5" font-weight="500" fill="#FFFFFF">Dify / vLLM 医疗对话与病历流</text>
+      <line x1="42" y1="84" x2="326" y2="84" stroke="#38383A" stroke-width="0.75" />
 
-      <circle cx="26" cy="113" r="3.5" fill="#A5B4FC" />
-      <text x="39" y="117" class="sans" font-size="12.5" font-weight="500" fill="#E2E8F0">小模型蒸馏、LoRA 与端侧部署</text>
+      <!-- Row 2 -->
+      <circle cx="28" cy="105" r="3.5" fill="#3F9EFF" />
+      <text x="42" y="109.5" class="sans" font-size="13.5" font-weight="500" fill="#FFFFFF">LLM 驱动的 AutoResearch 闭环</text>
+      <line x1="42" y1="125" x2="326" y2="125" stroke="#38383A" stroke-width="0.75" />
 
-      <line x1="20" y1="130" x2="248" y2="130" stroke="#232B38" stroke-width="1" />
-      <text x="20" y="148" class="mono" font-size="10.5" fill="#94A3B8">Python &#183; C++ &#183; Kotlin &#183; Vue &#183; Java</text>
+      <!-- Row 3 -->
+      <circle cx="28" cy="145" r="3.5" fill="#3F9EFF" />
+      <text x="42" y="149.5" class="sans" font-size="13.5" font-weight="500" fill="#FFFFFF">小模型蒸馏、LoRA 与端侧部署</text>
+      <line x1="20" y1="163" x2="326" y2="163" stroke="#38383A" stroke-width="0.75" />
+
+      <!-- Footer -->
+      <text x="20" y="181" class="mono" font-size="11" fill="#AEAEB2">Python &#183; C++ &#183; Kotlin &#183; Vue &#183; Java</text>
     </g>
   </g>
 
-  <!-- Crisp Outer Border -->
-  <rect x="0.5" y="0.5" width="959" height="225" rx="14" stroke="#30363D" />
+  <!-- Crisp Hairline Border -->
+  <rect x="0.5" y="0.5" width="959" height="235" rx="22" stroke="#38383A" stroke-width="1" />
 </svg>

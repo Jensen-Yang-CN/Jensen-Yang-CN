@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="114" viewBox="0 0 960 114" fill="none" role="img" aria-label="Key Engineering Metrics Summary">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+      .num { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif; font-variant-numeric: tabular-nums; }
+    </style>
+  </defs>
+
+  <!-- Tile 1 -->
+  <g transform="translate(0, 2)">
+    <rect x="0.5" y="0.5" width="228" height="110" rx="18" fill="#FFFFFF" stroke="#D1D1D6" stroke-width="1" />
+    <text x="20" y="29" class="sans" font-size="12" font-weight="600" fill="#4A4A4F">JSON 合法率</text>
+    <text x="20" y="72" class="num" font-size="34" font-weight="700" letter-spacing="-0.02em" fill="#0062CE">100%</text>
+    <text x="20" y="95" class="sans" font-size="12" fill="#4A4A4F">Mova-AI &#183; LoRA 蒸馏微调</text>
+  </g>
+
+  <!-- Tile 2 -->
+  <g transform="translate(244, 2)">
+    <rect x="0.5" y="0.5" width="228" height="110" rx="18" fill="#FFFFFF" stroke="#D1D1D6" stroke-width="1" />
+    <text x="20" y="29" class="sans" font-size="12" font-weight="600" fill="#4A4A4F">单路 RTF 降幅</text>
+    <text x="20" y="72" class="num" font-size="34" font-weight="700" letter-spacing="-0.02em" fill="#000000">&#8722;24%</text>
+    <text x="20" y="95" class="sans" font-size="12" fill="#4A4A4F">IndexTTS-2.5 &#183; B200 BF16</text>
+  </g>
+
+  <!-- Tile 3 -->
+  <g transform="translate(488, 2)">
+    <rect x="0.5" y="0.5" width="228" height="110" rx="18" fill="#FFFFFF" stroke="#D1D1D6" stroke-width="1" />
+    <text x="20" y="29" class="sans" font-size="12" font-weight="600" fill="#4A4A4F">自治实验轮数</text>
+    <text x="20" y="72" class="num" font-size="34" font-weight="700" letter-spacing="-0.02em" fill="#000000">113</text>
+    <text x="20" y="95" class="sans" font-size="12" fill="#4A4A4F">AutoResearch &#183; 双门控回滚</text>
+  </g>
+
+  <!-- Tile 4 -->
+  <g transform="translate(732, 2)">
+    <rect x="0.5" y="0.5" width="227.5" height="110" rx="18" fill="#FFFFFF" stroke="#D1D1D6" stroke-width="1" />
+    <text x="20" y="29" class="sans" font-size="12" font-weight="600" fill="#4A4A4F">预处理 Token 降幅</text>
+    <text x="20" y="72" class="num" font-size="34" font-weight="700" letter-spacing="-0.02em" fill="#0062CE">&#8722;75.3%</text>
+    <text x="20" y="95" class="sans" font-size="12" fill="#4A4A4F">Dify + vLLM &#183; 峰值提速 3.8&#215;</text>
+  </g>
+</svg>
